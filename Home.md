@@ -73,7 +73,7 @@ You can also download kml or kmz from the Internet.
 
 ```objective-C
 NSString *inputURL = @"http://www.example.org/sample.kml"; //download url
-if([wg_kml download:inputURL] == 0){/success to download
+if([wg_kml download:inputURL] == 0){ //success to download
 	[wg_kml loadpolys]; //load polygons
 }
 ```
@@ -95,6 +95,5 @@ Networklink is also available. You can get all linked files recursively.
 ### Notice
 
 * This class does not support the altitude value in the coordinate.
-
 * Please be sure that some KML files are too big to show on mobile devices.
 
